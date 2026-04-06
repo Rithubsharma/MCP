@@ -1,0 +1,9 @@
+[project]
+name = "clipboard-mcp"
+version = "0.1.0"
+description = "Clipboard Manager MCP Server"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=1.27.0",
+]
